@@ -1,6 +1,8 @@
 // Hero background images
 import heroBackground from "./hero-background-245503.png";
 import backgroundPattern from "./background-pattern-42b50e.png";
+import knight from "./knight.png";
+import starLogo from "./star_logo.svg";
 
 // Logos
 import firewarmLogo from "./firewarm-logo.svg";
@@ -11,9 +13,6 @@ import twitterIcon from "./twitter-icon.svg";
 import discordIcon from "./discord-icon.svg";
 import telegramIcon from "./telegram-icon.svg";
 
-// Fonts
-import tenorSansFont from "../fonts/TenorSans-Regular.ttf";
-
 export {
   heroBackground,
   backgroundPattern,
@@ -22,5 +21,6 @@ export {
   twitterIcon,
   discordIcon,
   telegramIcon,
-  tenorSansFont,
+  knight,
+  starLogo,
 };

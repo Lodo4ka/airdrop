@@ -45,7 +45,7 @@ a {
 /* Custom fonts */
 @font-face {
   font-family: 'Tenor Sans';
-  src: url('../fonts/TenorSans-Regular.ttf') format('truetype');
+  src: url('/fonts/TenorSans-Regular.ttf') format('truetype');
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -67,4 +67,51 @@ a {
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
+}
+
+/* Custom utility classes */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+@media (min-width: 640px) {
+  .container {
+    padding: 0 1.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .container {
+    padding: 0 2rem;
+  }
+}
+
+/* Custom button styles */
+.btn-primary {
+  background: var(--color-white);
+  color: var(--color-primary);
+  border-radius: 8px;
+  padding: 12px 24px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.btn-secondary {
+  background: var(--color-gray-light);
+  color: var(--color-white);
+  border: 1px solid var(--color-white);
+  border-radius: 8px;
+  padding: 12px 24px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  background: #f3f4f6;
+}
+
+.btn-secondary:hover {
+  background: rgba(116, 116, 116, 0.2);
 }
