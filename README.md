@@ -1,51 +1,83 @@
-# Airdrop
+# FIREWARM Airdrop Landing Page
 
-A React + TypeScript project built with Vite, Redux Toolkit, and Tailwind CSS.
+Современная лендинг-страница для airdrop кампании FIREWARM, созданная на основе дизайна из Figma.
 
-## Features
+## Технологии
 
-- ⚡️ Vite for fast development and builds
-- ⚛️ React 19 with TypeScript
-- 🎨 Tailwind CSS for styling
-- 🔄 Redux Toolkit for state management
-- 📱 Telegram Web App integration
-- 🔗 TON Connect for wallet integration
-- 🛠️ ESLint + Prettier for code quality
+- **React 19** - современный UI фреймворк
+- **TypeScript** - типизированный JavaScript
+- **Tailwind CSS 4** - утилитарный CSS фреймворк
+- **Vite** - быстрый сборщик
+- **Feature Sliced Design** - архитектура проекта
 
-## Quick Start
-
-```bash
-# Install dependencies
-npm install
-
-# Start development server
-npm run dev
-
-# Build for production
-npm run build
-
-# Preview production build
-npm run preview
-
-# Run linting
-npm run lint
-```
-
-## Project Structure
+## Структура проекта
 
 ```
 src/
-├── app/           # App configuration (store, hooks)
-├── pages/         # Page components
-├── shared/        # Shared UI components
-├── entities/      # Business entities
-├── features/      # Feature-specific components
-├── widgets/       # Complex UI blocks
-└── assets/        # Static assets
+├── assets/           # Изображения и статические ресурсы
+├── entities/         # Бизнес-сущности
+│   └── quest/        # Сущность квеста
+├── features/         # Функциональные модули
+│   ├── hero/         # Hero секция
+│   ├── quest-list/   # Список квестов
+│   ├── prize-distribution/ # Распределение призов
+│   └── footer/       # Футер
+├── pages/            # Страницы приложения
+└── app/              # Конфигурация приложения
 ```
 
-## Development
+## Компоненты
 
-The project follows Feature-Sliced Design architecture for better maintainability and scalability.
+### Hero Section
+- Фон с градиентом и изображениями
+- Логотип FIREWARM
+- Главный заголовок с градиентным текстом
+- Кнопки подключения кошелька
+- Информация о призовом фонде
 
-Built with the same setup as the TON Crypto Market project.
+### Prize Distribution
+- Карточки с призами разных уровней
+- Адаптивная сетка
+- Стилизованные карточки с прозрачностью
+
+### Quest List
+- Список квестов с разными статусами
+- Кнопки действий (Check, Download, Input)
+- Состояния: pending, completed, active
+
+### Footer
+- Логотип FIREWARM
+- Социальные иконки (Twitter, Discord, Telegram)
+- Копирайт информация
+
+## Запуск проекта
+
+```bash
+# Установка зависимостей
+npm install
+
+# Запуск в режиме разработки
+npm run dev
+
+# Сборка для продакшена
+npm run build
+
+# Предварительный просмотр сборки
+npm run preview
+```
+
+## Особенности реализации
+
+- **Адаптивный дизайн** - корректно отображается на всех устройствах
+- **CSS переменные** - все цвета вынесены в переменные
+- **Feature Sliced Design** - четкая архитектура компонентов
+- **TypeScript** - полная типизация
+- **Оптимизированные изображения** - все изображения из Figma интегрированы
+
+## Дизайн
+
+Страница полностью соответствует дизайну из Figma с:
+- Точными цветами и градиентами
+- Правильными шрифтами (Tenor Sans, SF Pro Text)
+- Корректными размерами и отступами
+- Анимациями и эффектами
