@@ -22,15 +22,15 @@ export const Button: React.FC<ButtonProps> = ({
 
   if (variant === "transparent") {
     return (
-      <div
-        className={`${classes} relative bg-gradient-to-b from-gray-700 via-gray-800 to-gray-900 border border-gray-400/30 shadow-lg hover:border-gray-300/50 hover:shadow-xl hover:scale-105`}
+      <button
+        className={`${classes} relative bg-black/20 backdrop-blur-md border border-white/20 shadow-2xl hover:shadow-3xl hover:scale-105 transition-all duration-300 before:absolute before:inset-0 before:bg-gradient-to-b before:from-white/30 before:via-white/5 before:to-transparent before:rounded-[52px] before:pointer-events-none before:backdrop-blur-sm after:absolute after:top-0 after:left-0 after:right-0 after:h-[1px] after:bg-gradient-to-r after:from-transparent after:via-white/80 after:to-transparent after:rounded-t-[52px] after:pointer-events-none`}
+        onClick={onClick}
+        disabled={disabled}
       >
-        {/* Glossy effect overlay */}
-        <div className="absolute inset-0 bg-gradient-to-b from-white/20 via-white/5 to-transparent rounded-[52px] pointer-events-none"></div>
-        <span className="text-white font-medium text-[22px] tracking-[-8%] uppercase relative z-10">
+        <span className="text-white font-bold text-[22px] tracking-[-1.76px] uppercase relative z-10 drop-shadow-lg">
           {children}
         </span>
-      </div>
+      </button>
     );
   }
 
@@ -45,7 +45,7 @@ export const Button: React.FC<ButtonProps> = ({
         onClick={onClick}
         disabled={disabled}
       >
-        <span className="font-medium text-[25px] tracking-[-8%]">
+        <span className="font-medium text-[25px] tracking-[-8%] tenor-sans">
           {children}
         </span>
       </button>
@@ -55,7 +55,7 @@ export const Button: React.FC<ButtonProps> = ({
   if (variant === "black") {
     return (
       <button className={classes} onClick={onClick} disabled={disabled}>
-        <span className="font-medium text-[25px] tracking-[8%]">
+        <span className="font-medium text-[25px] tracking-[8%] tenor-sans">
           {children}
         </span>
       </button>

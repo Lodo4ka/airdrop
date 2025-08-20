@@ -16,7 +16,7 @@ export const UidInputSection: React.FC<UidInputSectionProps> = ({ className = ""
     <section className={`py-20 bg-black ${className}`}>
       <div className="container mx-auto px-4 text-center">
         {/* Heading */}
-        <h2 className="text-white text-4xl md:text-5xl font-bold uppercase mb-12">
+        <h2 className="text-white text-4xl md:text-5xl font-bold uppercase mb-12 tenor-sans">
           ENTER YOUR UID FROM OUR GAME
         </h2>
 
@@ -32,7 +32,7 @@ export const UidInputSection: React.FC<UidInputSectionProps> = ({ className = ""
 
           <button
             onClick={handleCheckUid}
-            className="bg-[rgba(116,116,116,0.1)] border border-white text-white rounded-lg px-6 py-4 font-medium text-lg hover:bg-[rgba(116,116,116,0.2)] transition-all duration-300"
+            className="bg-[rgba(116,116,116,0.1)] border border-white text-white rounded-lg px-6 py-4 font-medium text-lg hover:bg-[rgba(116,116,116,0.2)] transition-all duration-300 tenor-sans"
           >
             Check UID
           </button>
